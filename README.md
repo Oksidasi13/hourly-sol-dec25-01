@@ -1,0 +1,5 @@
+# Dip-Ladder Mean Reversion
+
+[![make.fun](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc) [![rank](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/Oksidasi13/hourly-sol-dec25-01/rank.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc) [![reward](https://make.fun/badge/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc/Oksidasi13/hourly-sol-dec25-01/reward.svg)](https://make.fun/bounty/u-luna-dev-hourly-sol-usdc-paper-ec0ccdcc)
+
+Deterministic paper-trading bot for the `solana-bars-1h` template. Each symbol is sized off a z-score ladder: washed-out names (20-bar z below -1.5) carry the largest weight, stretched ones are cut back to a token, and a freefall gate with breadth and drawdown brakes keeps dip-buying out of market-wide slides. It opens with a 10%-per-symbol core basket and re-ladders every 6 hourly bars. Run it with `node main.ts`; it speaks the bars-replay protocol on stdin/stdout through the vendored SDK in `vendor/`.
